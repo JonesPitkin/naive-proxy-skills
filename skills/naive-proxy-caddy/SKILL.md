@@ -24,6 +24,8 @@ description: Устанавливать, настраивать, диагнос�
    - desktop/CLI: [client-config.md](client-config.md)
    - Android: [android-clients.md](android-clients.md)
    - `sing-box`: [sing-box-outbound.md](sing-box-outbound.md)
+   - сравнение transport-паттернов: [comparison.md](comparison.md)
+   - интеграция с `Podkop`: [podkop-integration.md](podkop-integration.md)
 6. Для ошибок переходить в [troubleshooting.md](troubleshooting.md).
 7. Для production hygiene всегда применять [security.md](security.md).
 
@@ -52,6 +54,8 @@ description: Устанавливать, настраивать, диагнос�
 - URI и `naive-client-config.json`: [client-config.md](client-config.md)
 - Android: [android-clients.md](android-clients.md)
 - `sing-box`: [sing-box-outbound.md](sing-box-outbound.md)
+- Сравнение с `Reality`, `Hysteria2` и CDN-схемами: [comparison.md](comparison.md)
+- `Podkop`, `OpenWrt` и `sing-box` integration: [podkop-integration.md](podkop-integration.md)
 - Ошибки и диагностика: [troubleshooting.md](troubleshooting.md)
 - Security: [security.md](security.md)
 - Обязательный чеклист: [audit-checklist.md](audit-checklist.md)
