@@ -1,0 +1,25 @@
+{
+  order forward_proxy before file_server
+  log {
+    exclude http.log.error
+  }
+}
+
+:443, proxy.example.com {
+  tls admin@example.com
+  encode gzip zstd
+
+  route {
+    forward_proxy {
+      basic_auth naiveuser strongpassword
+      hide_ip
+      hide_via
+      probe_resistance
+    }
+
+    reverse_proxy https://example.com {
+      header_up Host {upstream_hostport}
+      header_up X-Forwarded-Host {host}
+    }
+  }
+}

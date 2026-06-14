@@ -1,0 +1,16 @@
+{
+  "type": "naive",
+  "tag": "NaiveProxy",
+  "server": "proxy.example.com",
+  "server_port": 443,
+  "username": "user",
+  "password": "pass",
+  "tls": {
+    "enabled": true,
+    "server_name": "proxy.example.com",
+    "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+    }
+  }
+}

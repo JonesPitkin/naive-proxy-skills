@@ -1,0 +1,19 @@
+skill_name: naive-proxy-caddy
+language: ru
+domain:
+  - vpn
+  - proxy
+  - caddy
+  - naiveproxy
+requires_audit: true
+audit_skill: nidox-vpn-detection-defense-skill
+primary_sources:
+  - https://github.com/Ieveltyanna/naive-caddy-installer
+  - https://denpiligrim.ru/guides/naive-proxy
+  - https://github.com/klzgrad/naiveproxy
+  - https://caddyserver.com/docs/
+  - https://github.com/klzgrad/forwardproxy/tree/naive
+interface:
+  display_name: "NaiveProxy через Caddy"
+  short_description: "Установка, аудит и диагностика NaiveProxy на VPS"
+  default_prompt: "Use $naive-proxy-caddy to audit ports 80/443, verify DNS and Cloudflare mode, then prepare or troubleshoot a NaiveProxy + Caddy deployment on Debian or Ubuntu."
